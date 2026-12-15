@@ -1,0 +1,19 @@
+REEL #11 - "Vuelve al VWAP el 93%... y aun así pierde" (52 s)
+Portada: portada_reel11.png -> "Editar portada" > "Agregar desde el carrete".
+
+DESCRIPCIÓN PARA PEGAR:
+El precio vuelve al VWAP el 93% de las veces. Y aun así, operarlo pierde. Lo medimos.
+
+📊 Después de tocar 2 desvíos, el precio volvió al VWAP ese mismo día 93 de cada 100 veces (EUR/USD H1).
+💡 La idea parece obvia: vender arriba, comprar abajo, salir en el VWAP.
+❌ La probamos en 6 mercados, en M15 y H1 (2024–2026): 36 pruebas, miles de operaciones cada una. Las 36 perdieron.
+
+¿Por qué? Antes de volver, el precio suele ir más lejos y te saca:
+• Con el stop igual a la ganancia: gana 40 de cada 100.
+• Con el stop al doble: gana 57… pero para no perder necesitaba 67.
+
+Un dato que se cumple no siempre es una ventaja.
+
+El VWAP con sus bandas y la estadística en tu propio gráfico: CEA Anchored VWAP and Profile, gratis en MQL5 (link en el perfil).
+Esto no es asesoramiento financiero.
+#trading #vwap #forex #backtesting #analisistecnico #sinhumo
